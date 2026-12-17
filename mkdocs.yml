@@ -1,0 +1,10 @@
+site_name: 王艺哲的个人主页
+site_description: 哈尔滨工业大学软件工程本科生个人主页
+site_url: https://hex-39c5bb.github.io/Lab4-2024112454-pages/
+theme:
+  name: material
+nav:
+  - 首页: index.md
+  - 科研经历: research.md
+  - 项目经历: projects.md
+  - 获奖情况: awards.md
